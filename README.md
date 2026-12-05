@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 05/12/2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,9 +46,13 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1920" height="1080" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/77f99d52-fcbf-4a05-95fe-88b12463e1f3" />
+<img width="1920" height="1080" alt="Screenshot (89)" src="https://github.com/user-attachments/assets/3f34a5ef-da16-4776-98d4-319adb474868" />
+<img width="1920" height="1080" alt="Screenshot (90)" src="https://github.com/user-attachments/assets/a91cfb55-59a8-4f39-8ffe-3aca7eedd27f" />
 
-### Name:
-### Register Number:
+
+### Name: MOHAMED HAFEEL J
+### Register Number: 212226240086
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
